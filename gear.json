@@ -14,6 +14,7 @@
     "ef40":      {"make": "Canon",       "model": "EF 40mm f/2.8 STM",               "mount": "canon-ef"},
     "fujinon60": {"make": "Fujifilm",    "model": "Super EBC Fujinon 60mm f/4",      "mount": "fixed-ga645i"},
     "ultron35":  {"make": "Voigtländer", "model": "Ultron 35mm f/2 Aspherical",      "mount": "leica-m"},
+    "nokton50":  {"make": "Voigtländer", "model": "Nokton 50mm f/1.5",               "mount": "leica-m"},
     "takumar55": {"make": "Pentax",      "model": "SMC Takumar 6x7 55mm f/3.5",      "mount": "pentax-67"},
     "fa75":      {"make": "Pentax",      "model": "SMC Pentax-FA 645 75mm f/2.8",    "mount": "pentax-645"}
   },
