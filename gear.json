@@ -1,0 +1,30 @@
+{
+  "default_camera": "makina67",
+  "default_film": "gold200",
+  "cameras": {
+    "makina67": {"make": "Plaubel",  "model": "Makina 67",   "mount": "fixed-makina67", "default_lens": "nikkor80"},
+    "rebelg":   {"make": "Canon",    "model": "EOS Rebel G", "mount": "canon-ef",       "default_lens": "ef40"},
+    "ga645i":   {"make": "Fujifilm", "model": "GA645i",      "mount": "fixed-ga645i",   "default_lens": "fujinon60"},
+    "m7":       {"make": "Leica",    "model": "M7",          "mount": "leica-m",        "default_lens": "ultron35"},
+    "p67":      {"make": "Pentax",   "model": "6x7 MLU",     "mount": "pentax-67",      "default_lens": "takumar55"},
+    "645n2":    {"make": "Pentax",   "model": "645NII",      "mount": "pentax-645",     "default_lens": "fa75"}
+  },
+  "lenses": {
+    "nikkor80":  {"make": "Nikon",       "model": "Nikkor 80mm f/2.8",               "mount": "fixed-makina67"},
+    "ef40":      {"make": "Canon",       "model": "EF 40mm f/2.8 STM",               "mount": "canon-ef"},
+    "fujinon60": {"make": "Fujifilm",    "model": "Super EBC Fujinon 60mm f/4",      "mount": "fixed-ga645i"},
+    "ultron35":  {"make": "Voigtländer", "model": "Ultron 35mm f/2 Aspherical",      "mount": "leica-m"},
+    "takumar55": {"make": "Pentax",      "model": "SMC Takumar 6x7 55mm f/3.5",      "mount": "pentax-67"},
+    "fa75":      {"make": "Pentax",      "model": "SMC Pentax-FA 645 75mm f/2.8",    "mount": "pentax-645"}
+  },
+  "films": {
+    "gold200": 200,
+    "portra400": 400,
+    "monopan50": 50,
+    "ektar100": 100,
+    "portra160": 160,
+    "ektacolor400": 400,
+    "ektacolor800": 800,
+    "portra800": 800
+  }
+}

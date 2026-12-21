@@ -78,6 +78,18 @@ After the last frame of each strip the script waits. Load the next strip, positi
 
 `FORMAT` only sets the frame count. Framing, focus, exposure presets and flat field are set in NegPy.
 
+## Retagging exports
+
+NegPy copies the scanning camera's data (aperture, shutter, ISO, focal length) into the exported TIFFs. After exporting, run `negpy_retag.py` on the export folder to show the film camera instead:
+
+```bash
+python3 negpy_retag.py ~/path/to/exports --film gold200
+python3 negpy_retag.py ~/path/to/exports --camera makina67 --iso 400
+python3 negpy_retag.py --list
+```
+
+It deletes aperture, shutter, focal length, serial numbers and maker notes, then sets ISO to the film speed and Make, Model and lens to the film camera. Cameras, lenses and films are presets in `gear.json` next to the script. Each camera and lens has a `mount`; a camera names its `default_lens`, and `--lens KEY` picks any lens with the same mount (a lens that doesn't fit is refused). `--lens` with text that isn't a key is used as the lens name as-is. `default_camera` and `default_film` are used when `--camera` or `--film` is left out. `--make`, `--model`, `--lens-make` and `--iso` override a preset for one run, `--no-lens` leaves the lens tags alone, and `--recursive` includes subfolders. It needs [exiftool](https://exiftool.org). Run it on exported TIFFs only, never on the ARWs.
+
 ## Limits
 
 - The detection logic has been tested with simulated preview frames only, not on macOS with a real camera. Try a few frames with `--verbose` first.
